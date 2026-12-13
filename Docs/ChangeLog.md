@@ -6,6 +6,12 @@
 
 ## Change Log
 
+## v1.55.01 (Dec. 13, 2026)
+
+- Forever:
+  - Added a live player-location arrow to the Alliance and Horde Eastern Kingdoms and Kalimdor maps
+  - Player coordinates use the same world-to-map transforms as the dynamically generated taxi nodes
+
 ## v1.55.00 (Dec. 01, 2026)
 
 - TOC update to support WoW 12.1.7

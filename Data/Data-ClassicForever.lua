@@ -99,6 +99,8 @@ private.BuildTransportMap({
 	WorldMapID = 13,
 	Faction = "Alliance",
 	DynamicMarkers = true,
+	PlayerArrow = true,
+	PlayerArrowInstance = 0,
 	-- UiMap 1463 (taxi map, Eastern Kingdoms), from UiMapAssignment. anchor -6, -4 centres the marker on the node.
 	transform = { region = { -15980, -11880, 5817, 9917 }, size = 512, anchorX = -6, anchorY = -4, snap = 0.5 },
 	nodes = {
@@ -144,6 +146,8 @@ private.BuildTransportMap({
 	WorldMapID = 13,
 	Faction = "Horde",
 	DynamicMarkers = true,
+	PlayerArrow = true,
+	PlayerArrowInstance = 0,
 	-- UiMap 1463 (taxi map, Eastern Kingdoms), from UiMapAssignment. anchor -6, -4 centres the marker on the node.
 	transform = { region = { -15980, -11880, 5817, 9917 }, size = 512, anchorX = -6, anchorY = -4, snap = 0.5 },
 	nodes = {
@@ -186,6 +190,8 @@ private.BuildTransportMap({
 	WorldMapID = 12,
 	Faction = "Alliance",
 	DynamicMarkers = true,
+	PlayerArrow = true,
+	PlayerArrowInstance = 1,
 	-- UiMap 1464 (taxi map, Kalimdor), from UiMapAssignment. anchor -6, -4 centres the marker on the node.
 	transform = { region = { -11870, -13370, 12470, 10970 }, size = 512, anchorX = -6, anchorY = -4, snap = 0.5 },
 	nodes = {
@@ -227,6 +233,8 @@ private.BuildTransportMap({
 	WorldMapID = 12,
 	Faction = "Horde",
 	DynamicMarkers = true,
+	PlayerArrow = true,
+	PlayerArrowInstance = 1,
 	-- UiMap 1464 (taxi map, Kalimdor), from UiMapAssignment. anchor -6, -4 centres the marker on the node.
 	transform = { region = { -11870, -13370, 12470, 10970 }, size = 512, anchorX = -6, anchorY = -4, snap = 0.5 },
 	nodes = {
