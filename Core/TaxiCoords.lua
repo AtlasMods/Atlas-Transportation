@@ -112,7 +112,8 @@ local function getDefaultStyles()
 end
 
 -- def fields:
---   ZoneName, WorldMapID, Faction, DynamicMarkers   copied to the map table
+--   ZoneName, WorldMapID, Faction, DynamicMarkers, PlayerArrow, PlayerArrowInstance
+--   copied to the map table
 --   transform   see private.WorldToMap; used for nodes with pos
 --   styles      optional, overrides / extends the default styles by kind
 --   nodes       list of node entries (see below) or plain legend rows such as { "" }
@@ -149,6 +150,9 @@ function private.BuildTransportMap(def)
 		WorldMapID = def.WorldMapID,
 		Faction = def.Faction,
 		DynamicMarkers = def.DynamicMarkers,
+		PlayerArrow = def.PlayerArrow,
+		PlayerArrowTransform = def.PlayerArrow and def.transform or nil,
+		PlayerArrowInstance = def.PlayerArrowInstance,
 	}
 	local coords = {}
 
