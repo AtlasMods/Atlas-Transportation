@@ -13,6 +13,7 @@
 - Removed the GPL text files from the `Docs` folder
 - Readme: clarified that free distribution is required by Blizzard's add-on policy, not by the license
 - Readme: replaced the links to the old atlasmod.com website and forum, which are no longer in use
+- Readme: updated the GitHub links, as the Atlas repositories have moved to https://github.com/AtlasMods
 
 ## v1.55.01 (Dec. 13, 2026)
 
